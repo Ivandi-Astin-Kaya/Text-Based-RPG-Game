@@ -191,7 +191,7 @@ class Pahlawan:
 
 # Kelas Musuh
 class Musuh:
-    def __init__(self, jenis_musuh)
+    def __init__(self, jenis_musuh):
         self.jenis_musuh = jenis_musuh
         self.giliran = 0
         if jenis_musuh == "biasa":
