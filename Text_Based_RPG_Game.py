@@ -230,7 +230,7 @@ class Musuh:
             # Jika darah boss <= 30, damage skill dikali 1.5
             if self.nyawa <= 30.0: # Ini untuk skill
                 jumlah_serangan *= 1.5
-                cetak_cepat("💢 Boss marah besar! Damage meningkat x1.5! Total damage: {jumlah_serangan:.1f}")
+                cetak_cepat(f"💢 Boss marah besar! Damage meningkat x1.5! Total damage: {jumlah_serangan:.1f}")
         else:
             # Serangan biasa (bisa critical untuk semua musuh)
             if random.random() < 0.2:
@@ -239,7 +239,7 @@ class Musuh:
             # Jika boss dan darah <= 30, damage serangan biasa dikali 1.5
             if self.jenis_musuh == "boss" and self.nyawa <= 30.0: # Ini untuk serangan biasa
                 jumlah_serangan *= 1.5
-                cetak_cepat("💢 Boss marah besar! Damage meningkat x1.5! Total damage: {jumlah_serangan:.1f}")
+                cetak_cepat(f"💢 Boss marah besar! Damage meningkat x1.5! Total damage: {jumlah_serangan:.1f}")
         self.giliran += 1
         return jumlah_serangan
 
